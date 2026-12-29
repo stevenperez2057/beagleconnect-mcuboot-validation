@@ -1,0 +1,9 @@
+﻿Board: BeagleConnect Freedom C5
+Status: FAILURE REPRODUCED
+Warning: Deprecated symbol BOOT_SWAP_USING_SCRATCH is enabled.
+Error: Aborting due to Kconfig deprecation warnings
+
+Board: BeagleConnect Freedom C7
+Status: FAILURE REPRODUCED
+Warning: Deprecated symbol BOOT_SWAP_USING_SCRATCH is enabled.
+Error: Aborting due to Kconfig deprecation warnings

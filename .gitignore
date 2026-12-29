@@ -1,0 +1,40 @@
+# Zephyr build directories
+build/
+build-*/
+cmake-build-*/
+
+# Compiled firmware
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.a
+
+# Local environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Private credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
